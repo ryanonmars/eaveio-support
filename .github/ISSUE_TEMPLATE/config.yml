@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Eaveio support and FAQs
+    url: https://ryanonmars.github.io/eaveio-support/
+    about: Find answers before opening a public issue.

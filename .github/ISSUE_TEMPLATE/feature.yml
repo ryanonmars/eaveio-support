@@ -1,0 +1,13 @@
+name: Feature request
+description: Suggest an improvement to Eaveio.
+body:
+  - type: markdown
+    attributes:
+      value: "**This issue is public.** Leave out personal information, private broadcast names, audio recordings, and private diagnostic logs."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Eaveio to do?
+      description: Describe the situation where this would help.
+    validations:
+      required: true

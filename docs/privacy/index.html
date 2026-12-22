@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Eaveio handles nearby audio, music recognition, and your privacy.">
+  <title>Privacy Policy · Eaveio</title>
+  <link rel="icon" href="../assets/eaveio-mark.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="banner">
+    <div class="frame">
+      <nav class="topbar" aria-label="Main">
+        <a class="wordmark" href="../">eaveio</a>
+        <div class="nav-links">
+          <a href="../">Support</a>
+          <a href="./" aria-current="page">Privacy</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div>
+          <h1>Privacy Policy</h1>
+          <p>How Eaveio handles live audio and related information.</p>
+          <p class="date">Effective December 22, 2026</p>
+        </div>
+        <img class="hero-mark" src="../assets/eaveio-mark.png" alt="" width="512" height="512">
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="frame article-layout" tabindex="-1">
+    <nav class="contents" aria-label="On this page">
+      <a href="#nearby">Nearby audio</a>
+      <a href="#recognition">Music recognition</a>
+      <a href="#controls">Permissions and choices</a>
+      <a href="#retention">Storage and deletion</a>
+      <a href="#services">External services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <article>
+      <section id="nearby">
+        <h2>Nearby discovery and audio</h2>
+        <p>When you start a broadcast and select Eaveio Audio as the output on your iPhone, Eaveio receives the audio sent to that output. It buffers audio for live playback and sends the stream directly to connected nearby devices over a local or peer-to-peer network. Eaveio has no developer-operated audio relay server.</p>
+        <p>The <strong>broadcast name</strong> is visible to nearby devices. It initially uses the device name provided by iOS, which may be a generic name. You can edit it before broadcasting. Nearby discovery also advertises a randomly generated broadcast identifier, listener count, and the song title and artist when available. Those details can be visible before someone joins.</p>
+        <p>Connected listeners can receive additional track details, such as the album, an artwork link, catalog identifiers, and estimated playback position. The local stream has no app-level encryption or listener authentication. Treat it as public to devices that can reach it. Choose a name and audio you are comfortable sharing.</p>
+      </section>
+
+      <section id="recognition">
+        <h2>Music recognition</h2>
+        <p>When <strong>Recognize Music</strong> is on, Eaveio uses Apple’s ShazamKit to identify music in audio you broadcast. ShazamKit creates an audio fingerprint from short portions of the routed audio and sends the fingerprint to Apple for matching. Apple says ShazamKit does not send the raw audio and the signature cannot be turned back into the original audio. Eaveio uses the returned match to display and share the track information described above.</p>
+        <p>Apple processes recognition requests under its own privacy practices and may receive network information such as an IP address. Eaveio does not control Apple’s retention or deletion of recognition data. <a href="https://developer.apple.com/shazamkit/">About ShazamKit</a> · <a href="https://www.apple.com/legal/privacy/data/en/music-recognition/">Apple’s music recognition privacy information</a></p>
+      </section>
+
+      <section id="controls">
+        <h2>Permissions and choices</h2>
+        <ul>
+          <li><strong>Local Network.</strong> iOS asks for permission so Eaveio can advertise and find broadcasts and connect to nearby devices. Change access in iOS Settings under <strong>Privacy &amp; Security → Local Network</strong>.</li>
+          <li><strong>Audio routing.</strong> Eaveio asks you to confirm before broadcasting or joining a public stream. It uses the audio you route to Eaveio Audio and does not request access to your microphone or music library. Tap <strong>Stop Broadcasting</strong> to end nearby sharing. Select another output in Control Center to end the local Eaveio Audio route. As a listener, open the player and tap <strong>Stop Listening</strong>.</li>
+          <li><strong>Recognition.</strong> Music recognition is on by default. Turn it off in Eaveio under <strong>More Options → Diagnostics → Recognize Music</strong>. Live nearby audio works with recognition off.</li>
+        </ul>
+      </section>
+
+      <section id="retention">
+        <h2>Storage, retention, and deletion</h2>
+        <p>Eaveio has no account sign-in and does not include developer-operated advertising, tracking, or analytics. The app holds live audio in temporary memory buffers and does not save a recording or keep a broadcast or recognition history. Nearby people or services may retain information they receive independently. Eaveio cannot remove their copies.</p>
+        <p>The broadcast name and recognition preference are stored on your device until you change them or remove the app’s local data. Active track details are temporary. Artwork may be held in memory or the system’s web cache. The app and its audio extension keep local diagnostics such as connection state, audio levels, route events, and errors. The extension writes a temporary event log. Eaveio does not automatically send those diagnostics to the developer.</p>
+        <p>To remove Eaveio’s local app data, delete the app from your iPhone. Offloading preserves app data. If you have posted information to GitHub, contact the developer using the link below and identify the issue without reposting the information. Apple, GitHub, and other third-party services handle information they receive under their own policies.</p>
+      </section>
+
+      <section id="services">
+        <h2>External services and links</h2>
+        <p>Eaveio may request album artwork from Apple or Shazam. These requests reveal ordinary connection information, such as your IP address, and the artwork requested. When you choose <strong>Open in…</strong>, Eaveio checks which supported music apps are available on your iPhone. Selecting a destination can pass a recording link or a title and artist search to Apple Music, Spotify, YouTube Music, TIDAL, Deezer, Amazon Music, or Google Search. If you choose <strong>Copy Song Information</strong>, Eaveio puts the displayed title and artist on the system clipboard.</p>
+        <p>This website is hosted on GitHub Pages. The site adds no analytics scripts. GitHub logs website visitors’ IP addresses for security. If you open or comment on an issue, your GitHub username and the information you post are public. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s Privacy Statement</a></p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact the developer</h2>
+        <p>Contact the Eaveio developer, <strong>@ryanonmars</strong>, through <a href="https://github.com/ryanonmars/eaveio-support/issues/new/choose">Eaveio’s GitHub issue tracker</a>. Issues and comments are public. Leave out personal information, audio, private broadcast names, and private diagnostic logs.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="frame footer">
+    <a class="wordmark" href="../">eaveio</a>
+    <a href="../">Support</a>
+  </footer>
+</body>
+</html>

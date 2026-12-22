@@ -1,0 +1,19 @@
+name: Bug report
+description: Report a problem you encountered in Eaveio.
+body:
+  - type: markdown
+    attributes:
+      value: "**This issue is public.** Leave out personal information, private broadcast names, audio recordings, and private diagnostic logs."
+  - type: input
+    id: environment
+    attributes:
+      label: Device, iOS version, and Eaveio version
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Include the steps you tried and what you expected to happen.
+    validations:
+      required: true

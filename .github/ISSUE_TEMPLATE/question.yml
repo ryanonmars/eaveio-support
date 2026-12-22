@@ -1,0 +1,13 @@
+name: Support or privacy question
+description: Ask a general question or request that the developer review an existing post.
+body:
+  - type: markdown
+    attributes:
+      value: "**This issue is public.** Leave out personal information, private broadcast names, audio recordings, and private diagnostic logs."
+  - type: textarea
+    id: question
+    attributes:
+      label: How can we help?
+      description: For an existing post, give its issue number without repeating its contents.
+    validations:
+      required: true
