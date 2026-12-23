@@ -1,80 +1,232 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Get help with Eaveio, read the privacy policy, or report an issue.">
-  <title>Support · Eaveio</title>
-  <link rel="icon" href="./assets/eaveio-mark.png" type="image/png">
-  <link rel="stylesheet" href="./assets/site.css">
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="banner">
-    <div class="frame">
-      <nav class="topbar" aria-label="Main">
-        <a class="wordmark" href="./">eaveio</a>
-        <div class="nav-links">
-          <a href="./" aria-current="page">Support</a>
-          <a href="./privacy/">Privacy</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eaveio · Good music travels.</title>
+    <meta
+      name="description"
+      content="Share live audio with people nearby on iPhone. Join the Eaveio external beta through TestFlight."
+    />
+    <meta name="theme-color" content="#090a09" />
+    <link rel="canonical" href="https://ryanonmars.github.io/eaveio-support/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ryanonmars.github.io/eaveio-support/" />
+    <meta property="og:title" content="Eaveio · Good music travels." />
+    <meta
+      property="og:description"
+      content="Share live audio with people nearby on iPhone. Join the Eaveio external beta through TestFlight."
+    />
+    <meta property="og:image" content="https://ryanonmars.github.io/eaveio-support/assets/share.jpg" />
+    <meta property="og:image:alt" content="Eaveio running on three iPhones connected by a chartreuse sound wave" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./assets/eaveio-mark.png" type="image/png" />
+    <link
+      rel="preload"
+      href="./assets/fonts/inter-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./assets/site.css" />
+    <script src="./assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="frame nav" aria-label="Main">
+        <a class="wordmark" href="./">
+          <img width="46" height="46" src="./assets/eaveio-mark.png" alt="" />
+          eaveio
+        </a>
+        <div class="links" id="links">
+          <a href="./" aria-current="page">Home</a>
+          <a href="./how-to/">How to</a>
+          <a href="./support/">Support</a>
         </div>
+        <a class="join" href="https://testflight.apple.com/join/dQ4nFy7V">
+          Join Beta
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+        <button class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu" hidden></button>
       </nav>
-      <div class="hero">
-        <div>
-          <h1>Support</h1>
-          <p>Get help with broadcasting and listening on Eaveio.</p>
-          <a class="action" href="#contact">Get help <span aria-hidden="true">↓</span></a>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="frame intro">
+          <h1>
+            Good music
+            <br />
+            <em>travels.</em>
+          </h1>
+          <p>Share what you’re listening to with the people around you.</p>
+          <a class="cta" href="https://testflight.apple.com/join/dQ4nFy7V">
+            Join the TestFlight Beta
+            <span class="arrow" aria-hidden="true"></span>
+          </a>
         </div>
-        <img class="hero-mark" src="./assets/eaveio-mark.png" alt="" width="512" height="512">
+        <div class="stage">
+          <canvas aria-hidden="true"></canvas>
+          <img
+            class="phone air"
+            src="./assets/screens/air.webp"
+            alt="Golden Hour broadcasting On Air with three listeners"
+            width="840"
+            height="1720"
+          />
+          <img
+            class="phone mini"
+            src="./assets/screens/mini.webp"
+            alt="Nearby with Golden Hour selected and the minimized listening bar"
+            width="840"
+            height="1720"
+          />
+          <img
+            class="phone player"
+            src="./assets/screens/player.webp"
+            alt="Golden Hour player showing Afterglow by Sol Arden, artwork, Open in… and Stop Listening"
+            width="840"
+            height="1720"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="frame controls">
+          <a class="explore" href="#sharing">
+            <span aria-hidden="true">↓</span>
+            Explore Eaveio
+          </a>
+          <button class="motion" aria-label="Pause animation" hidden></button>
+        </div>
+      </section>
+      <section class="sharing" id="sharing">
+        <p class="label">Nearby audio sharing</p>
+        <h2>
+          One broadcast.
+          <br />
+          Many headphones.
+        </h2>
+        <p>
+          Play music on your iPhone and select Eaveio Audio. Anyone nearby with Eaveio can join your public
+          broadcast and listen on their own iPhone over local or peer-to-peer Wi-Fi.
+        </p>
+        <a class="more" href="./how-to/#broadcast">Start a broadcast →</a>
+        <div class="diagram" aria-hidden="true">
+          <img alt="" width="76" height="76" src="./assets/eaveio-mark.png" />
+          <svg viewBox="0 0 600 155" fill="none">
+            <path id="routes" d="M300 0 C300 85 60 44 60 155 M300 0 V155 M300 0 C300 85 540 44 540 155" />
+            <use href="#routes" />
+          </svg>
+          <div>
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+      </section>
+      <div class="story frame">
+        <section class="scene">
+          <img
+            class="phone nearby"
+            src="./assets/screens/nearby.webp"
+            alt="Nearby broadcasts with track names and listener counts"
+            width="840"
+            height="1720"
+            loading="lazy"
+          />
+          <div class="caption">
+            <p class="label">Nearby</p>
+            <h2>Find a sound you like.</h2>
+            <p>
+              Browse live broadcasts around you. Check the listener count and, when available, the song and artist.
+              Tap a name and confirm to listen.
+            </p>
+            <a class="more" href="./how-to/#listen">Join a broadcast →</a>
+          </div>
+        </section>
+        <section class="scene">
+          <div class="record">
+            <div class="vinyl" aria-hidden="true"></div>
+            <img
+              class="phone player"
+              src="./assets/screens/player.webp"
+              alt="Golden Hour player showing Afterglow by Sol Arden, artwork, Open in… and Stop Listening"
+              width="840"
+              height="1720"
+              loading="lazy"
+            />
+          </div>
+          <div class="caption">
+            <p class="label">Music recognition</p>
+            <h2>What’s that song?</h2>
+            <p>
+              When ShazamKit finds a match, the title and artist travel with the audio. Open the player for album
+              art and estimated progress when available.
+            </p>
+            <a class="more" href="./how-to/#music">How recognition works →</a>
+          </div>
+        </section>
+        <section class="scene">
+          <img
+            class="phone mini"
+            src="./assets/screens/mini.webp"
+            alt="Nearby with Golden Hour selected and the minimized listening bar"
+            width="840"
+            height="1720"
+            loading="lazy"
+          />
+          <div class="caption">
+            <p class="label">Background listening</p>
+            <h2>Keep listening.</h2>
+            <p>
+              Minimize the player, switch apps or lock your iPhone. When iOS shows Now Playing, pause just your own
+              audio from the Lock Screen. Resume to catch up live.
+            </p>
+            <a class="more" href="./how-to/#player">Use the player →</a>
+          </div>
+        </section>
+        <section class="scene">
+          <img
+            class="phone open"
+            src="./assets/screens/selector.webp"
+            alt="Open in… lists Apple Music, Spotify and YouTube Music, followed by Search the Web and Copy Song Information"
+            width="840"
+            height="1720"
+            loading="lazy"
+          />
+          <div class="caption">
+            <p class="label">Open in…</p>
+            <h2>Hear it again.</h2>
+            <p>
+              Open a linked track in Apple Music or search for it in Spotify or YouTube Music.
+              You can also search the web or copy the song details.
+            </p>
+            <a class="more" href="./how-to/#music">See supported apps →</a>
+          </div>
+        </section>
       </div>
-    </div>
-  </header>
-
-  <main id="main" class="frame article-layout" tabindex="-1">
-    <nav class="contents" aria-label="On this page">
-      <a href="#faq">FAQs</a>
-      <a href="#releases">Release notes</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <article>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <details>
-          <summary>How do I start a broadcast?</summary>
-          <p>Open <strong>Broadcast</strong>, enter a name, tap <strong>Start Broadcasting</strong>, and confirm. Start playing audio and choose <strong>Eaveio Audio</strong> in the Now Playing output picker in Control Center. Open <strong>Nearby</strong> on a second iPhone to join.</p>
-        </details>
-        <details>
-          <summary>Why can’t I find a nearby broadcast?</summary>
-          <p>Check that the broadcaster shows <strong>On Air</strong> and that both iPhones allow Eaveio to access the Local Network. If discovery still fails, try connecting both phones to the same Wi-Fi network that allows devices to communicate with each other.</p>
-        </details>
-        <details>
-          <summary>How do I stop sharing or listening?</summary>
-          <p>Tap <strong>Stop Broadcasting</strong> to end sharing, then choose your usual audio output in Control Center if you want to switch away from Eaveio Audio. To leave someone else’s broadcast, open the player and tap <strong>Stop Listening</strong>.</p>
-        </details>
-        <details>
-          <summary>How do I turn music recognition off?</summary>
-          <p>In Eaveio, open <strong>More Options → Diagnostics</strong> and turn off <strong>Recognize Music</strong>. You can still broadcast and listen. Read the <a href="./privacy/#recognition">music recognition section of the Privacy Policy</a> for details.</p>
-        </details>
+      <section class="invite">
+        <h2>Bring a friend.</h2>
+        <p>The external TestFlight beta is open to iPhone users on iOS 27 or later.</p>
+        <a class="cta" href="https://testflight.apple.com/join/dQ4nFy7V">
+          Join the TestFlight Beta
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
       </section>
-
-      <section id="releases">
-        <h2>Release notes</h2>
-        <p>Public release notes will appear here as updates become available.</p>
-      </section>
-
-      <section id="contact">
-        <h2>Contact and feedback</h2>
-        <p>Reach the developer, <strong>@ryanonmars</strong>, on GitHub. Use the issue tracker for bug reports, feature requests, and support questions.</p>
-        <p class="notice"><strong>GitHub issues are public.</strong> Leave out personal information, private broadcast names, audio, and private diagnostic logs.</p>
-        <a class="text-action" href="https://github.com/ryanonmars/eaveio-support/issues/new/choose">Contact via GitHub <span aria-hidden="true">↗</span></a>
-      </section>
-    </article>
-  </main>
-
-  <footer class="frame footer">
-    <a class="wordmark" href="./">eaveio</a>
-    <a href="./privacy/">Privacy Policy</a>
-  </footer>
-</body>
+      <nav class="legacy" aria-label="Support shortcuts">
+        <a id="faq" href="./support/#faq">Frequently asked questions →</a>
+        <a id="contact" href="./support/#contact">Contact and feedback →</a>
+        <a id="releases" href="./support/#releases">Release notes →</a>
+      </nav>
+    </main>
+    <footer class="frame">
+      <a class="wordmark" href="./">
+        <img width="46" height="46" src="./assets/eaveio-mark.png" alt="" />
+        eaveio
+      </a>
+      <a href="./how-to/">How to</a>
+      <a href="./support/">Support</a>
+      <a href="./support/#releases">Release notes</a>
+      <a href="./privacy/">Privacy Policy</a>
+    </footer>
+  </body>
 </html>

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to use Eaveio</title>
+    <meta
+      name="description"
+      content="Install the TestFlight beta, start a public broadcast, join nearby audio and find recognized music on iPhone."
+    />
+    <meta name="theme-color" content="#090a09" />
+    <link rel="canonical" href="https://ryanonmars.github.io/eaveio-support/how-to/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ryanonmars.github.io/eaveio-support/how-to/" />
+    <meta property="og:title" content="How to use Eaveio" />
+    <meta
+      property="og:description"
+      content="Install the TestFlight beta, start a public broadcast, join nearby audio and find recognized music on iPhone."
+    />
+    <meta property="og:image" content="https://ryanonmars.github.io/eaveio-support/assets/share.jpg" />
+    <meta property="og:image:alt" content="Eaveio running on three iPhones connected by a chartreuse sound wave" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/eaveio-mark.png" type="image/png" />
+    <link
+      rel="preload"
+      href="../assets/fonts/inter-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../assets/site.css" />
+    <script src="../assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="frame nav" aria-label="Main">
+        <a class="wordmark" href="../">
+          <img width="46" height="46" src="../assets/eaveio-mark.png" alt="" />
+          eaveio
+        </a>
+        <div class="links" id="links">
+          <a href="../">Home</a>
+          <a href="../how-to/" aria-current="page">How to</a>
+          <a href="../support/">Support</a>
+        </div>
+        <a class="join" href="https://testflight.apple.com/join/dQ4nFy7V">
+          Join Beta
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+        <button class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu" hidden></button>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="frame page-heading">
+        <h1>How to use Eaveio</h1>
+        <p>
+          For your first broadcast, grab two nearby iPhones running iOS 27 or later. One shares audio and the other
+          listens.
+        </p>
+      </div>
+      <div class="frame article-layout">
+        <nav class="contents" aria-label="On this page">
+          <a href="#install">Install</a>
+          <a href="#broadcast">Broadcast</a>
+          <a href="#output">Audio output</a>
+          <a href="#live">On Air</a>
+          <a href="#listen">Join</a>
+          <a href="#player">Player</a>
+          <a href="#music">Music recognition</a>
+          <a href="#troubleshoot">Troubleshooting</a>
+        </nav>
+        <article>
+          <section id="install">
+            <h2>Install the beta</h2>
+            <ol>
+              <li>
+                Install Apple’s
+                <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>
+                from the App Store on each iPhone.
+              </li>
+              <li>
+                Open the
+                <a href="https://testflight.apple.com/join/dQ4nFy7V">Eaveio external beta invitation</a>
+                on each phone. Accept the invitation in TestFlight and tap
+                <strong>Install</strong>. Use the same build on both phones.
+              </li>
+              <li>
+                Turn on Wi-Fi and open Eaveio. Allow
+                <strong>Local Network</strong>
+                access when prompted on each phone. Eaveio uses the audio you route to it and needs no microphone
+                or music library access.
+              </li>
+            </ol>
+          </section>
+          <section class="step" id="broadcast">
+            <div>
+              <h2>Name your broadcast</h2>
+              <ol>
+                <li>
+                  Tap <strong>Broadcast</strong> and enter a public <strong>Broadcast Name</strong>. Eaveio starts with your device name and remembers your choice.
+                </li>
+                <li>
+                  Tap
+                  <strong>Start Broadcasting</strong>. Read
+                  <strong>Start a Public Broadcast</strong>, turn on
+                  <strong>I understand and agree</strong>
+                  and tap
+                  <strong>Confirm</strong>.
+                </li>
+                <li>
+                  Anyone nearby can hear audio routed to Eaveio Audio, including other apps and voice recordings. Only share audio you have permission to share.
+                </li>
+              </ol>
+            </div>
+            <img
+              class="phone setup"
+              src="../assets/screens/setup.webp"
+              alt="Broadcast Name and Start Broadcasting"
+              width="840"
+              height="1720"
+              loading="lazy"
+            />
+          </section>
+          <section class="step" id="output">
+            <div>
+              <h2>Choose Eaveio Audio</h2>
+              <ol>
+                <li>Start playing audio in the app you want to share before selecting an output.</li>
+                <li>
+                  In <strong>Control Center</strong>, tap the audio output icon in
+                  <strong>Now Playing</strong>.
+                </li>
+                <li>
+                  Select
+                  <strong>Eaveio Audio</strong>. If Eaveio says
+                  <strong>Waiting for audio…</strong>, resume playback in the source app. To back out during setup, tap
+                  <strong>Cancel Broadcast</strong>.
+                </li>
+              </ol>
+            </div>
+            <img
+              class="phone output"
+              src="../assets/screens/output.webp"
+              alt="Select an Audio Output instructions"
+              width="840"
+              height="1720"
+              loading="lazy"
+            />
+          </section>
+          <section class="step" id="live">
+            <div>
+              <h2>Check you’re on air</h2>
+              <ol>
+                <li>
+                  Return to
+                  <strong>Broadcast</strong>. Look for
+                  <strong>On Air</strong>
+                  and a moving waveform. The
+                  <strong>Listeners</strong>
+                  count changes as people join and leave.
+                </li>
+                <li>
+                  To end sharing, tap
+                  <strong>Stop Broadcasting</strong>. Before joining another broadcast, switch from Eaveio Audio to your usual output in Control Center.
+                </li>
+              </ol>
+            </div>
+            <img
+              class="phone air"
+              src="../assets/screens/air-front.webp"
+              alt="Golden Hour broadcasting On Air with three listeners"
+              width="840"
+              height="1720"
+              loading="lazy"
+            />
+          </section>
+          <section class="step" id="listen">
+            <div>
+              <h2>Join a broadcast</h2>
+              <ol>
+                <li>
+                  Open <strong>Nearby</strong> and tap a broadcast name.
+                </li>
+                <li>
+                  Review <strong>Join a Public Broadcast</strong>, turn on <strong>I understand and agree</strong>
+                  and tap <strong>Confirm</strong> to open the player.
+                </li>
+              </ol>
+            </div>
+            <img
+              class="phone nearby"
+              src="../assets/screens/nearby-front.webp"
+              alt="Nearby broadcasts with track names and listener counts"
+              width="840"
+              height="1720"
+              loading="lazy"
+            />
+          </section>
+          <section class="step" id="player">
+            <div>
+              <h2>Listen and leave</h2>
+              <ol>
+                <li>
+                  Tap the down arrow to minimize the player. You can switch apps or lock your phone and keep
+                  listening.
+                </li>
+                <li>
+                  When iOS shows Now Playing on the Lock Screen, play and pause affect only your phone. Resuming
+                  returns to live audio. You can also tap
+                  <strong>Resume Live Audio</strong>
+                  in the paused player.
+                </li>
+                <li>
+                  Tap the listening bar or the selected broadcast to reopen the player. Tap
+                  <strong>Stop Listening</strong>
+                  to leave.
+                </li>
+              </ol>
+            </div>
+            <img
+              class="phone player"
+              src="../assets/screens/player-front.webp"
+              alt="Golden Hour player showing Afterglow by Sol Arden, artwork, Open in… and Stop Listening"
+              width="840"
+              height="1720"
+              loading="lazy"
+            />
+          </section>
+          <section class="step" id="music">
+            <div>
+              <h2>Find a recognized song</h2>
+              <ol>
+                <li>
+                  On the broadcasting phone,
+                  <strong>More Options (…) → Diagnostics → Recognize Music</strong>
+                  is on by default. It uses the internet to send an audio fingerprint to Apple for matching. You
+                  can turn it off and still share audio.
+                </li>
+                <li>
+                  Look in
+                  <strong>Now Playing</strong>
+                  on the broadcaster or open the listener’s player. A match can include artist, album, artwork and
+                  estimated progress.
+                </li>
+                <li>
+                  Tap
+                  <strong>Open in…</strong>
+                  to see your installed music apps. <strong>Open song</strong> opens a linked recording in Apple Music.
+                  <strong>Search for song</strong> looks up the title and artist in Spotify, YouTube Music,
+                  TIDAL, Deezer, Amazon Music or Apple Music.
+                </li>
+                <li>
+                  <strong>Search the Web</strong> and <strong>Copy Song Information</strong> are always at the
+                  bottom of the list, even if you have no supported music apps installed.
+                </li>
+              </ol>
+            </div>
+            <img
+              class="phone open"
+              src="../assets/screens/selector-front.webp"
+              alt="Open in… lists Apple Music, Spotify and YouTube Music, followed by Search the Web and Copy Song Information"
+              width="840"
+              height="1720"
+              loading="lazy"
+            />
+          </section>
+          <section id="troubleshoot">
+            <h2>Troubleshooting</h2>
+            <details>
+              <summary>No broadcasts nearby?</summary>
+              <p>
+                Check
+                <strong>On Air</strong>
+                on the sharing phone. On both iPhones, enable Eaveio under
+                <strong>Settings → Privacy &amp; Security → Local Network</strong>. Keep Wi-Fi on. If peer-to-peer discovery fails, try the same Wi-Fi network with communication
+                between devices allowed.
+              </p>
+            </details>
+            <details>
+              <summary>Eaveio Audio missing or silent?</summary>
+              <p>
+                Check that broadcast setup is active and audio is playing. Reopen the output menu. If you see
+                <strong>Audio route unavailable</strong>, try starting again.
+              </p>
+            </details>
+            <details>
+              <summary>Can’t switch roles?</summary>
+              <p>
+                Stop listening before starting a broadcast. To switch to listening, cancel setup or stop
+                broadcasting and switch the audio output away from Eaveio Audio.
+              </p>
+            </details>
+            <details>
+              <summary>Track not identified?</summary>
+              <p>
+                Check the broadcaster’s internet connection and recognition setting. Some audio won’t match. You
+                can keep listening either way.
+              </p>
+            </details>
+            <p><a href="../support/#contact">Contact support →</a></p>
+          </section>
+        </article>
+      </div>
+    </main>
+    <footer class="frame">
+      <a class="wordmark" href="../">
+        <img width="46" height="46" src="../assets/eaveio-mark.png" alt="" />
+        eaveio
+      </a>
+      <a href="../how-to/">How to</a>
+      <a href="../support/">Support</a>
+      <a href="../support/#releases">Release notes</a>
+      <a href="../privacy/">Privacy Policy</a>
+    </footer>
+  </body>
+</html>
